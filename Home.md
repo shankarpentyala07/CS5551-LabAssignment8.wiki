@@ -1,6 +1,6 @@
 Welcome to the CS5551-LabAssignment8 wiki!
 
-In this assignment,we have updated the existing application by adding Cordova Oauth plugin.Below are the images flow of only the additional updated functionality of the app using Oauth.
+In this assignment,I have updated the existing application by adding Cordova Oauth plugin.Below are the images flow of only the additional updated functionality of the app using Oauth.
 
 Images Flow:
 
